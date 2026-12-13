@@ -4,6 +4,12 @@
 
 # Entry package — Baccarat Rouge 540: Write the Home Recipe
 
+## Notes
+
+- 把一瓶高级香水拆成家常菜谱的写法，笑点在于用厨房的语言去复刻奢侈品的仪式感。
+- 藏红花和琥珀这类香调一旦写成配料表，就会自带一种认真胡闹的反差。
+- 这类条目的分寸在于既要像真的配方，又要让读者一眼看出不可能照着做。
+
 Slug: `u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670`
 Deadline: 2026-12-13 20:10 CST. Entry fee: $0 (free), reward $2, 10 places.
 
